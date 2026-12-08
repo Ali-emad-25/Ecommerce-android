@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Route</string>
+
+    <!-- Brand & Splash -->
+    <string name="cd_route_logo">Route logo</string>
+    <string name="cd_splash_action">Route — Go to Sign In</string>
+
+    <!-- Sign In -->
+    <string name="sign_in_greeting_title">Welcome Back To Route</string>
+    <string name="sign_in_greeting_subtitle">Please sign in with your mail</string>
+    <string name="label_user_name">User Name</string>
+    <string name="placeholder_user_name">enter your name</string>
+    <string name="label_password">Password</string>
+    <string name="placeholder_password">enter your password</string>
+    <string name="action_forgot_password">Forgot password</string>
+    <string name="action_login">Login</string>
+    <string name="prompt_no_account">Don’t have an account? </string>
+    <string name="action_create_account">Create Account</string>
+    <string name="cd_toggle_password_visibility">Toggle password visibility</string>
+
+    <!-- Sign Up -->
+    <string name="label_full_name">Full Name</string>
+    <string name="placeholder_full_name">enter your full name</string>
+    <string name="label_mobile_number">Mobile Number</string>
+    <string name="placeholder_mobile_number">enter your mobile no.</string>
+    <string name="label_email_address">E-mail address</string>
+    <string name="placeholder_email_address">enter your email address</string>
+    <string name="action_sign_up">Sign up</string>
+    <string name="prompt_have_account">Already have an account? </string>
+    <string name="action_sign_in_link">Sign In</string>
+
+    <!-- Validation & Feedback -->
+    <string name="error_user_name_required">Please enter your email address.</string>
+    <string name="error_full_name_required">Full name must be at least 3 characters.</string>
+    <string name="error_mobile_invalid">Please enter a valid mobile number (e.g. 01012345678).</string>
+    <string name="error_email_invalid">Please enter a valid email address.</string>
+    <string name="error_password_too_short">Password must be at least 6 characters.</string>
+    <string name="error_reset_code_required">Please enter the reset code sent to your email.</string>
+    <string name="error_network_unavailable">Unable to reach Route servers. Check your internet connection.</string>
+
+    <!-- Forgot Password Dialog -->
+    <string name="forgot_password_title">Reset Password</string>
+    <string name="forgot_password_subtitle">Enter your registered email address to receive a reset code.</string>
+    <string name="forgot_password_code_subtitle">Enter the verification code sent to your email.</string>
+    <string name="forgot_password_new_pass_subtitle">Enter your new password to complete the reset.</string>
+    <string name="label_reset_code">Reset Code</string>
+    <string name="placeholder_reset_code">enter 6-digit code</string>
+    <string name="label_new_password">New Password</string>
+    <string name="placeholder_new_password">enter new password</string>
+    <string name="action_send_code">Send Code</string>
+    <string name="action_verify_code">Verify Code</string>
+    <string name="action_reset_password">Update Password</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="msg_password_updated">Password updated. You can now sign in.</string>
+
+    <!-- Authenticated Home -->
+    <string name="home_welcome_kicker">Signed in to Route</string>
+    <string name="home_profile_title">Account Details</string>
+    <string name="home_label_full_name">Full Name</string>
+    <string name="home_label_email">E-mail Address</string>
+    <string name="home_label_mobile">Mobile Number</string>
+    <string name="home_label_role">Role</string>
+    <string name="action_sign_out">Sign Out</string>
+</resources>

@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Route</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f9801e49e1c43457===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'route-blue': '#004182',
+        'on-route-blue': '#FFFFFF',
+        'splash-glow': '#4B78BC',
+        'surface': '#FFFFFF',
+        'on-surface': '#1A1C20',
+        'on-surface-muted': '#76777C',
+        'surface-subtle': '#F0F0F6',
+        'outline': '#C6C6CC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'primary-10': '#001B3D',
+        'primary-20': '#003063',
+        'primary-30': '#0C4687',
+        'primary-50': '#4B78BC',
+        'primary-90': '#D6E3FF',
+        'primary-95': '#ECF0FF',
+        'neutral-10': '#1A1C20',
+        'neutral-50': '#76777C',
+        'neutral-80': '#C6C6CC',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-route-blue text-on-route-blue font-body antialiased">
+  <main class="min-h-screen w-full max-w-md mx-auto bg-route-blue flex flex-col justify-start px-page-margin pt-section pb-gutter-xl">
+    <!-- Route Brand Wordmark -->
+    <header class="flex justify-center mb-section">
+      <svg class="w-[220px] h-auto text-on-route-blue" viewBox="0 0 220 76" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Route logo">
+        <path d="M8 56V49H25V14H36C52 14 58 24 58 31C58 39 51 46 36 46H25" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M34 46L51 64L62 53" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <ellipse cx="78" cy="48" rx="15" ry="17" stroke="currentColor" stroke-width="2.4"></ellipse>
+        <path d="M103 31V50C103 59 110 65 119 65C128 65 135 59 135 50V31" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M148 12V53C148 61 153 65 161 65C166 65 170 63 172 60" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M148 31H170" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+        <path d="M176 48H210C210 38 203 31 193 31C183 31 176 39 176 48C176 58 183 65 194 65C202 65 208 61 210 55" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+    </header>
+
+    <!-- Greeting Section -->
+    <section class="mb-gutter-xl">
+      <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-route-blue text-balance">Welcome Back To Route</h1>
+      <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-route-blue mt-gutter-xs text-pretty">Please sign in with your mail</p>
+    </section>
+
+    <!-- Sign In Form -->
+    <form class="flex flex-col gap-gutter-lg" onsubmit="event.preventDefault();">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-sm w-full">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-route-blue">User Name</span>
+        <input type="text" name="username" autocomplete="username" placeholder="enter your name" class="w-full bg-surface text-on-surface placeholder:text-on-surface-muted rounded-lg px-gutter-md py-gutter-md font-body text-body-lg border-0 focus:outline-none focus:ring-2 focus:ring-primary-90 transition-shadow duration-state-change ease-state-change">
+      </label>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-sm w-full">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-route-blue">Password</span>
+          <div class="relative flex items-center w-full bg-surface rounded-lg focus-within:ring-2 focus-within:ring-primary-90 transition-shadow duration-state-change ease-state-change">
+            <input id="signin-password" type="password" name="password" autocomplete="current-password" placeholder="enter your password" class="w-full bg-transparent text-on-surface placeholder:text-on-surface-muted rounded-lg pl-gutter-md pr-12 py-gutter-md font-body text-body-lg border-0 focus:outline-none focus:ring-0">
+            <button type="button" id="toggle-signin-password" aria-label="Toggle password visibility" class="absolute right-gutter-md inline-flex items-center justify-center text-on-surface-muted hover:text-on-surface focus-visible:outline-none">
+              <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">visibility_off</span>
+            </button>
+          </div>
+        </label>
+
+        <div class="flex justify-end">
+          <a href="#forgot-password" class="font-body text-body-lg text-on-route-blue hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-90 rounded-sm">
+            <span data-design-text-token="body-lg">Forgot password</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full mt-gutter-md bg-surface text-route-blue rounded-lg px-gutter-lg py-gutter-md font-headline text-headline-md text-center transition-colors duration-state-change ease-state-change hover:bg-primary-95 active:bg-primary-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-90">
+        <span data-design-text-token="headline-md">Login</span>
+      </button>
+    </form>
+
+    <!-- Bottom Account Link -->
+    <footer class="mt-gutter-lg text-center">
+      <p class="font-body text-body-lg text-on-route-blue">
+        <span data-design-text-token="body-lg">Don’t have an account? </span>
+        <a href="../sign-up/SignUp.html" class="font-label text-label-lg text-on-route-blue hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-90 rounded-sm">
+          <span data-design-text-token="label-lg">Create Account</span>
+        </a>
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('toggle-signin-password');
+      var input = document.getElementById('signin-password');
+      if (btn && input) {
+        btn.addEventListener('click', function () {
+          var isPassword = input.type === 'password';
+          input.type = isPassword ? 'text' : 'password';
+          var icon = btn.querySelector('.material-symbols-outlined');
+          if (icon) icon.textContent = isPassword ? 'visibility' : 'visibility_off';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

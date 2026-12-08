@@ -1,0 +1,6 @@
+{
+  "name": "Route",
+  "description": "Route mobile application featuring the custom Route splash screen, sign-in, account registration, and workspace experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

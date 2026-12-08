@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Splash Screen — Route</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f9801e49e1c43457===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'route-blue': '#004182',
+        'on-route-blue': '#FFFFFF',
+        'splash-glow': '#4B78BC',
+        'surface': '#FFFFFF',
+        'on-surface': '#1A1C20',
+        'on-surface-muted': '#76777C',
+        'surface-subtle': '#F0F0F6',
+        'outline': '#C6C6CC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'primary-10': '#001B3D',
+        'primary-20': '#003063',
+        'primary-30': '#0C4687',
+        'primary-50': '#4B78BC',
+        'primary-90': '#D6E3FF',
+        'primary-95': '#ECF0FF',
+        'neutral-10': '#1A1C20',
+        'neutral-50': '#76777C',
+        'neutral-80': '#C6C6CC',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-route-blue text-on-route-blue font-body antialiased">
+  <main class="min-h-screen w-full bg-route-blue relative overflow-hidden flex items-center justify-center px-page-margin">
+    <!-- Top ambient glow -->
+    <div aria-hidden="true" class="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 w-[520px] h-[280px] rounded-full bg-splash-glow opacity-55 blur-3xl"></div>
+
+    <!-- Bottom ambient glow -->
+    <div aria-hidden="true" class="pointer-events-none absolute -bottom-28 left-1/2 -translate-x-1/2 w-[520px] h-[280px] rounded-full bg-splash-glow opacity-55 blur-3xl"></div>
+
+    <!-- Centered Route Brand Wordmark -->
+    <a href="../sign-in/SignIn.html" aria-label="Route — Go to Sign In" class="relative z-10 inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-90 rounded-lg p-gutter-sm">
+      <svg class="w-[260px] h-auto text-on-route-blue" viewBox="0 0 220 76" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Route logo">
+        <path d="M8 56V49H25V14H36C52 14 58 24 58 31C58 39 51 46 36 46H25" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M34 46L51 64L62 53" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <ellipse cx="78" cy="48" rx="15" ry="17" stroke="currentColor" stroke-width="2.4"></ellipse>
+        <path d="M103 31V50C103 59 110 65 119 65C128 65 135 59 135 50V31" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M148 12V53C148 61 153 65 161 65C166 65 170 63 172 60" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M148 31H170" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+        <path d="M176 48H210C210 38 203 31 193 31C183 31 176 39 176 48C176 58 183 65 194 65C202 65 208 61 210 55" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+    </a>
+  </main>
+
+
+</body></html>
